@@ -1,0 +1,1 @@
+semua bounty kecuali yg berbayar di kerjakan, ikuti workflow 6 langkah: scout, riset, build fresh, uji, verifikasi, submit. Build entry JSON Cleanup Sprint dari nol.
